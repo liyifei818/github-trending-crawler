@@ -1,0 +1,14 @@
+rank,full_name,language,stars,forks,period_stars,period,is_new,delta_stars,description,url
+1,heygen-com/hyperframes,TypeScript,102895,9764,2731,today,1,,"Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",https://github.com/heygen-com/hyperframes
+2,mksglu/context-mode,JavaScript,39952,2828,1524,today,1,,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",https://github.com/mksglu/context-mode
+3,abhinavxd/libredesk,Go,4667,623,773,today,1,,"Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",https://github.com/abhinavxd/libredesk
+4,horizon-rust/horizon,Rust,12346,2434,131,today,1,,Minecraft 26.3 rewritten in Rust.,https://github.com/horizon-rust/horizon
+5,openai/skills,Python,29678,2153,99,today,1,,Skills Catalog for Codex,https://github.com/openai/skills
+6,Alishahryar1/free-claude-code,Python,79683,12375,500,today,1,,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",https://github.com/Alishahryar1/free-claude-code
+7,twobirdsfly/Hentai-Park,TypeScript,14267,1839,3388,today,1,,"跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",https://github.com/twobirdsfly/Hentai-Park
+8,AlexsJones/llmfit,Rust,40573,2855,553,today,1,,Hundreds of models & providers. One command to find what runs on your hardware.,https://github.com/AlexsJones/llmfit
+9,KeygraphHQ/shannon,TypeScript,53812,6556,672,today,1,,"Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",https://github.com/KeygraphHQ/shannon
+10,NousResearch/hermes-agent,Python,272040,62550,676,today,1,,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+11,qbittorrent/qBittorrent,C++,42497,5104,40,today,1,,qBittorrent BitTorrent client,https://github.com/qbittorrent/qBittorrent
+12,openai/openai-cookbook,Jupyter Notebook,77966,13174,70,today,1,,Examples and guides for using the OpenAI API,https://github.com/openai/openai-cookbook
+13,Genymobile/scrcpy,C,157516,14442,165,today,1,,Display and control your Android device,https://github.com/Genymobile/scrcpy
