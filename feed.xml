@@ -5,77 +5,77 @@
     <link>https://liyifei818.github.io/github-trending-crawler/</link>
     <description>每天更新的 GitHub 热门仓库榜单</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:53:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:57:56 +0000</lastBuildDate>
     <atom:link href='https://liyifei818.github.io/github-trending-crawler/feed.xml' rel='self' type='application/rss+xml'/>
     <item>
-      <title>twobirdsfly/Hentai-Park</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <guid isPermaLink='true'>https://github.com/twobirdsfly/Hentai-Park</guid>
-      <description>+3,388 stars 今日 · TypeScript · 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink='true'>https://github.com/mattpocock/skills</guid>
+      <description>+1,243 stars 今日 · Shell · Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>heygen-com/hyperframes</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid isPermaLink='true'>https://github.com/heygen-com/hyperframes</guid>
-      <description>+2,731 stars 今日 · TypeScript · Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>shanraisshan/claude-code-best-practice</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid isPermaLink='true'>https://github.com/shanraisshan/claude-code-best-practice</guid>
+      <description>+1,184 stars 今日 · HTML · from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>mksglu/context-mode</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <guid isPermaLink='true'>https://github.com/mksglu/context-mode</guid>
-      <description>+1,524 stars 今日 · JavaScript · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>openai/plugins</title>
+      <link>https://github.com/openai/plugins</link>
+      <guid isPermaLink='true'>https://github.com/openai/plugins</guid>
+      <description>+1,136 stars 今日 · JavaScript · OpenAI Plugins</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>abhinavxd/libredesk</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <guid isPermaLink='true'>https://github.com/abhinavxd/libredesk</guid>
-      <description>+773 stars 今日 · Go · Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>commaai/openpilot</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid isPermaLink='true'>https://github.com/commaai/openpilot</guid>
+      <description>+719 stars 今日 · Python · openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>NousResearch/hermes-agent</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <guid isPermaLink='true'>https://github.com/NousResearch/hermes-agent</guid>
-      <description>+676 stars 今日 · Python · The agent that grows with you</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>google-gemini/gemini-skills</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid isPermaLink='true'>https://github.com/google-gemini/gemini-skills</guid>
+      <description>+718 stars 今日 · Python · Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>KeygraphHQ/shannon</title>
-      <link>https://github.com/KeygraphHQ/shannon</link>
-      <guid isPermaLink='true'>https://github.com/KeygraphHQ/shannon</guid>
-      <description>+672 stars 今日 · TypeScript · Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>obra/superpowers</title>
+      <link>https://github.com/obra/superpowers</link>
+      <guid isPermaLink='true'>https://github.com/obra/superpowers</guid>
+      <description>+712 stars 今日 · Shell · An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>AlexsJones/llmfit</title>
-      <link>https://github.com/AlexsJones/llmfit</link>
-      <guid isPermaLink='true'>https://github.com/AlexsJones/llmfit</guid>
-      <description>+553 stars 今日 · Rust · Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink='true'>https://github.com/Leonxlnx/cinetic</guid>
+      <description>+677 stars 今日 · TypeScript · Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>Alishahryar1/free-claude-code</title>
-      <link>https://github.com/Alishahryar1/free-claude-code</link>
-      <guid isPermaLink='true'>https://github.com/Alishahryar1/free-claude-code</guid>
-      <description>+500 stars 今日 · Python · Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>aquasecurity/trivy</title>
+      <link>https://github.com/aquasecurity/trivy</link>
+      <guid isPermaLink='true'>https://github.com/aquasecurity/trivy</guid>
+      <description>+323 stars 今日 · Go · Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>Genymobile/scrcpy</title>
-      <link>https://github.com/Genymobile/scrcpy</link>
-      <guid isPermaLink='true'>https://github.com/Genymobile/scrcpy</guid>
-      <description>+165 stars 今日 · C · Display and control your Android device</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>unitycatalog/unitycatalog</title>
+      <link>https://github.com/unitycatalog/unitycatalog</link>
+      <guid isPermaLink='true'>https://github.com/unitycatalog/unitycatalog</guid>
+      <description>+68 stars 今日 · Java · Open, Multi-modal Catalog for Data &amp; AI</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>horizon-rust/horizon</title>
-      <link>https://github.com/horizon-rust/horizon</link>
-      <guid isPermaLink='true'>https://github.com/horizon-rust/horizon</guid>
-      <description>+131 stars 今日 · Rust · Minecraft 26.3 rewritten in Rust.</description>
-      <pubDate>Mon, 14 Dec 2026 13:53:32 +0000</pubDate>
+      <title>NVIDIA/physicsnemo</title>
+      <link>https://github.com/NVIDIA/physicsnemo</link>
+      <guid isPermaLink='true'>https://github.com/NVIDIA/physicsnemo</guid>
+      <description>+38 stars 今日 · Python · PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
+      <pubDate>Sat, 19 Dec 2026 04:57:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

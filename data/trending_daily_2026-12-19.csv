@@ -1,0 +1,14 @@
+rank,full_name,language,stars,forks,period_stars,period,is_new,delta_stars,description,url
+1,mattpocock/skills,Shell,352211,29857,1243,today,1,,Skills for Real Engineers. Straight from my .agents directory.,https://github.com/mattpocock/skills
+2,Leonxlnx/cinetic,TypeScript,4213,286,677,today,1,,"Cinematic launch films and motion design from code, directed by your coding agent.",https://github.com/Leonxlnx/cinetic
+3,openai/plugins,JavaScript,12074,1413,1136,today,1,,OpenAI Plugins,https://github.com/openai/plugins
+4,php/php-src,C,42002,8565,24,today,1,,The PHP Interpreter,https://github.com/php/php-src
+5,google-gemini/gemini-skills,Python,6648,681,718,today,1,,"Skills for the Gemini API, SDK and model/agent interactions",https://github.com/google-gemini/gemini-skills
+6,commaai/openpilot,Python,65889,11623,719,today,1,,"openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",https://github.com/commaai/openpilot
+7,shanraisshan/claude-code-best-practice,HTML,73706,7152,1184,today,1,,from vibe coding to agentic engineering - practice makes claude perfect,https://github.com/shanraisshan/claude-code-best-practice
+8,obra/superpowers,Shell,340519,30306,712,today,1,,An agentic skills framework & software development methodology that works.,https://github.com/obra/superpowers
+9,unitycatalog/unitycatalog,Java,4086,761,68,today,1,,"Open, Multi-modal Catalog for Data & AI",https://github.com/unitycatalog/unitycatalog
+10,fastrepl/anarlog,Rust,10650,888,24,today,1,,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",https://github.com/fastrepl/anarlog
+11,aquasecurity/trivy,Go,41142,1092,323,today,1,,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",https://github.com/aquasecurity/trivy
+12,vllm-project/vllm-ascend,Python,3526,3081,22,today,1,,Community maintained hardware plugin for vLLM on Huawei Ascend,https://github.com/vllm-project/vllm-ascend
+13,NVIDIA/physicsnemo,Python,3867,894,38,today,1,,"PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",https://github.com/NVIDIA/physicsnemo
